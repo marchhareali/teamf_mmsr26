@@ -43,12 +43,12 @@ def prepare_dataset(
     id_sets = [set(df["id"]) for df in tables.values()]
     common_ids = sorted(set.intersection(*id_sets))
     if not common_ids:
-        raise ValueError("No overlapping track IDs found across the .tsv files.")
+        raise ValueError("No intersection of track IDs found.")
 
     for name, df in tables.items():
         diff = len(df) - len(common_ids)
         if diff > 0:
-            print(f"  [Warning] Dropped {diff} unmatched track IDs from '{name}'.")
+            print(f"Dropped {diff} unmatched track IDs from '{name}'.")
 
     print(f"Aligned {len(common_ids)} common tracks across all files.")
 
