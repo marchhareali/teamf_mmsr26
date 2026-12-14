@@ -3,10 +3,8 @@ from src.retrievers.base import BaseRetriever
 
 
 class UnimodalRetriever(BaseRetriever):
-    """
-    Single-modality retriever supporting 'cosine', 'euclidean', and 'manhattan' 
-    (to satisfy the requirements in slide 24 of the UE project slides)
-    """
+    """Single-modality retriever supporting 'cosine', 'euclidean', and 'manhattan' 
+    (to satisfy the requirements in slide 24 of the UE project slides)"""
 
     def __init__(
         self,
