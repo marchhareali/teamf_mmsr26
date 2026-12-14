@@ -1,9 +1,9 @@
 teamF/
-├── data/              # This folder is not shown on git due to size (git-ignored), but this was the structure in my local folder in VS Code
-│   ├── raw/           # You have to move the 6 raw Music4All-Onion .tsv files here
-│   └── processed/     # After running processing code, we get aligned matrices, metadata
-│       └── cache/            # Saved JSON file of pre-computed top-200 tracks
-├── src/.....
+-├── data/              # This folder is not shown on git due to size (git-ignored), but this was the structure in my local folder in VS Code
+-│   ├── raw/           # You have to move the 6 raw Music4All-Onion .tsv files here
+-│   └── processed/     # After running processing code, we get aligned matrices, metadata
+-│       └── cache/            # Saved JSON file of pre-computed top-200 tracks
+-├── src/.....
 
 You'll need to create a virtual environment with pandas, numpy and scikit learn.
 
